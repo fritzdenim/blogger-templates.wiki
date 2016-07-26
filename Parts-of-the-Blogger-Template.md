@@ -22,8 +22,21 @@ The required tags of a Blogger Template are `<b:skin>` and `<b:section id="navba
 
 ## Variables
 
-Here are some page variables
-- `<data:blog.title/>` - Title of the blog set in Settings > Title
+Here are some data variables:
+
+### Data Blog
+- `data:blog.pageTitle` or `data:blog.title` - Title of the blog set in Settings > Title
+- `data:blog.languageDirection` - 
+- `data:blog.isMobile` - 
+- `data:blog.mobileClass` - 
+- `data:blog.pageType` - 
+- `data:blog.metaDescription` - 
+- `data:blog.homepageUrl` - 
+- `data:blog.enabledCommentProfileImages` - 
+- `data:blog.feedLinks` - 
+- `data:blog.blogId` - 
+- `data:blog.url` - 
+- `data:blog.homepageUrl` - 
 
 ## External Libraries
 To add external libraries to a blogger template:
