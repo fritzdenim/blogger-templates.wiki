@@ -24,19 +24,91 @@ The required tags of a Blogger Template are `<b:skin>` and `<b:section id="navba
 
 Here are some data variables:
 
-### Data Blog
-- `data:blog.pageTitle` or `data:blog.title` - Title of the blog set in Settings > Title
-- `data:blog.languageDirection` - 
-- `data:blog.isMobile` - 
-- `data:blog.mobileClass` - 
-- `data:blog.pageType` - 
-- `data:blog.metaDescription` - 
-- `data:blog.homepageUrl` - 
-- `data:blog.enabledCommentProfileImages` - 
-- `data:blog.feedLinks` - 
-- `data:blog.blogId` - 
-- `data:blog.url` - 
-- `data:blog.homepageUrl` - 
+### `data:blog.` Data Blog
+- `pageTitle` or `title` - Title of the blog set in Settings > Title
+- `languageDirection` - 
+- `isMobile` - 
+- `mobileClass` - 
+- `pageType` - 
+- `metaDescription` - 
+- `homepageUrl` - 
+- `enabledCommentProfileImages` - 
+- `feedLinks` - 
+- `blogId` - 
+- `url` - 
+- `homepageUrl` - 
+
+### `data:post.` Data Post
+- `id` - 
+- `timestampISO8601` - 
+- `timestamp` - 
+- `timestampLabel` - 
+- `dummyTag` - 
+- `firstImageUrl` - 
+- `title` - 
+- `link` - 
+- `dummyTag` - 
+- `isDateStart` - 
+- `isFirstPost` - 
+- `dateHeader` - 
+- `includeAd` - 
+- `backlinksLabel` - 
+- `authorLabel` - 
+- `authorProfileUrl` -
+- `hasJumpLink` -
+- `author` -
+- `allowComments` - 
+- `backlinks` - 
+- `createLinkUrl` - 
+- `commentFormIframeSrc` - 
+- `friendConnectJs` - 
+- `cmtfpIframe` - 
+- `commentSource` - 
+- `numComments` - 
+- `url` - 
+- `url.canonical` - 
+- `url.canonical.http` - 
+- `addCommentUrl` - 
+- `addCommentOnclick` - 
+- `commentLabelFull` - 
+- `showThreadedComments` - 
+- `allowComments` - 
+- `commentPagingRequired` - 
+- `hasOlderLinks` - 
+- `oldLinkClass` - 
+- `oldLinkClass` - 
+- `oldestLinkUrl` - 
+- `newLinkClass` - 
+- `newerLinkUrl` - 
+- `newestLinkUrl` - 
+- `avatarIndentClass` - 
+- `comments` - 
+- `commentPagingRequired` - 
+- `showBack` -
+- `allowIframeComments` - 
+- `iframeCommentSrc` - 
+- `embedCommentForm` - 
+- `addCommentUrl` - 
+- `addCommentOnclick` - 
+- `commentMsgs` - 
+- `commentConfig` - 
+- `commentHtml` - 
+- `noNewCommentsText` - 
+- `thumbnailUrl` - 
+- `snippet` - 
+- `appRpcRelayPath` - 
+- `viewType` - 
+
+
+### `data:widget` Data Widget
+- instanceId
+
+### `data:` Data (Other)
+- `postCommentMsg` - 
+- `numPosts` - 
+- `top.showPlusOne` - 
+
+
 
 ## External Libraries
 To add external libraries to a blogger template:
