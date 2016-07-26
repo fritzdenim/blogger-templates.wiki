@@ -1,5 +1,6 @@
 # Basic Parts of the Blogger Template
 
+## Basic
 The required tags of a Blogger Template are `<b:skin>` and `<b:section id="navbar">`. The section requires an ID. 
 
     <!DOCTYPE HTML>
@@ -18,3 +19,15 @@ The required tags of a Blogger Template are `<b:skin>` and `<b:section id="navba
         Demo
       </body>
     </html>
+
+## Variables
+
+Here are some page variables
+- `<data:blog.title/>` - Title of the blog set in Settings > Title
+
+## External Libraries
+To add external libraries to a blogger template:
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+    <script type="text/javascript" src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
